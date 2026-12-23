@@ -84,14 +84,14 @@ export const DEFAULT_CHART_APPEARANCE: ChartAppearanceSettings = {
   // Symbol / Candles
   colorBasedOnPrevClose: false,
   bodyVisible: true,
-  bodyUpColor: '#22c58b',
-  bodyDownColor: '#ef4466',
+  bodyUpColor: '#26b5a8',
+  bodyDownColor: '#ef5262',
   bordersVisible: true,
-  borderUpColor: '#22c58b',
-  borderDownColor: '#ef4466',
+  borderUpColor: '#26b5a8',
+  borderDownColor: '#ef5262',
   wickVisible: true,
-  wickUpColor: '#22c58b',
-  wickDownColor: '#ef4466',
+  wickUpColor: '#26b5a8',
+  wickDownColor: '#ef5262',
   precisionOverride: 'default',
   timezone: 'UTC',
 
@@ -113,22 +113,22 @@ export const DEFAULT_CHART_APPEARANCE: ChartAppearanceSettings = {
   showHighLowLines: false,
   showCountdownToBarClose: true,
   lockPriceToBarRatio: false,
-  crosshairColor: '#52525b',
+  crosshairColor: '#7187a8',
   crosshairStyle: 'dashed',
   crosshairWidth: 1,
 
   // Canvas
   backgroundType: 'solid',
-  backgroundColor: '#09090b',
-  backgroundGradientEnd: '#111116',
+  backgroundColor: '#0a1833',
+  backgroundGradientEnd: '#0d1b38',
   gridMode: 'both',
-  vertGridColor: '#131318',
-  horzGridColor: '#131318',
-  scalesTextColor: '#71717a',
+  vertGridColor: '#14284b',
+  horzGridColor: '#14284b',
+  scalesTextColor: '#91a4c3',
   scalesFontSize: 11,
-  scalesLinesColor: '#1c1c22',
+  scalesLinesColor: '#1a3158',
   showWatermark: false,
-  watermarkColor: 'rgba(244, 244, 246, 0.03)',
+  watermarkColor: 'rgba(238, 244, 255, 0.025)',
   topMarginPct: 12,
   bottomMarginPct: 14,
 
@@ -341,13 +341,13 @@ function getThemeCanvasDefaults(theme: 'dark' | 'light'): Partial<ChartAppearanc
   }
   return {
     backgroundType: 'solid',
-    backgroundColor: '#09090b',
-    backgroundGradientEnd: '#111116',
-    vertGridColor: '#131318',
-    horzGridColor: '#131318',
-    scalesTextColor: '#71717a',
-    scalesLinesColor: '#1c1c22',
-    watermarkColor: 'rgba(244, 244, 246, 0.03)',
+    backgroundColor: '#0a1833',
+    backgroundGradientEnd: '#0d1b38',
+    vertGridColor: '#14284b',
+    horzGridColor: '#14284b',
+    scalesTextColor: '#91a4c3',
+    scalesLinesColor: '#1a3158',
+    watermarkColor: 'rgba(238, 244, 255, 0.025)',
   };
 }
 
@@ -366,6 +366,18 @@ function loadInitialState(): {
     ...baseDefaults,
     ...(persisted?.settings ?? {}),
   };
+  const oldDarkCanvasColors = new Set([
+    '#09090b',
+    '#090b10',
+    '#131722',
+    '#1e222d',
+  ]);
+  if (
+    wsTheme === 'dark' &&
+    oldDarkCanvasColors.has(mergedSettings.backgroundColor.toLowerCase())
+  ) {
+    Object.assign(mergedSettings, getThemeCanvasDefaults('dark'));
+  }
 
   const customTemplates = Array.isArray(persisted?.customTemplates)
     ? persisted.customTemplates.filter(

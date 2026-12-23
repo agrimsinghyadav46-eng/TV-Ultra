@@ -7,49 +7,49 @@
   --tv-gutter: 0px;
   --tv-radius-panel: 0px;
 
-  /* Noir Carbon Institutional Palette â€” Dark */
-  --tv-bg-gutter: #070709;
-  --tv-bg-canvas: #09090b;
-  --tv-bg-panel: #0d0d10;
-  --tv-bg-elevated: #141418;
-  --tv-bg-hover: #1c1c22;
-  --tv-bg-active: #25252d;
-  --tv-glass: rgba(13, 13, 16, 0.84);
+  /* Deep royal-blue institutional palette */
+  --tv-bg-gutter: #081126;
+  --tv-bg-canvas: #0a1833;
+  --tv-bg-panel: #0d1b38;
+  --tv-bg-elevated: #101f40;
+  --tv-bg-hover: #173158;
+  --tv-bg-active: #1d3b67;
+  --tv-glass: rgba(13, 27, 56, 0.94);
 
-  --tv-border: rgba(255, 255, 255, 0.075);
-  --tv-border-strong: rgba(255, 255, 255, 0.13);
-  --tv-border-subtle: rgba(255, 255, 255, 0.042);
-  --tv-specular: inset 0 1px 0 rgba(255, 255, 255, 0.055);
+  --tv-border: rgba(92, 145, 210, 0.16);
+  --tv-border-strong: rgba(105, 160, 224, 0.28);
+  --tv-border-subtle: rgba(92, 145, 210, 0.08);
+  --tv-specular: inset 0 1px 0 rgba(161, 202, 255, 0.06);
 
-  --tv-text-primary: #f4f4f6;
-  --tv-text-secondary: #a1a1aa;
-  --tv-text-muted: #8b8b96;
+  --tv-text-primary: #eef4ff;
+  --tv-text-secondary: #b1bfd7;
+  --tv-text-muted: #7f94b5;
 
-  /* Monochrome Luxury Primary Action */
-  --tv-cta-bg: #f4f4f6;
-  --tv-cta-hover: #ffffff;
-  --tv-cta-text: #09090b;
+  /* Blue primary action */
+  --tv-cta-bg: #3159c8;
+  --tv-cta-hover: #416de0;
+  --tv-cta-text: #ffffff;
 
   /* Precision Financial Semantics */
-  --tv-bull: #22c58b;
-  --tv-bull-muted: rgba(34, 197, 139, 0.24);
-  --tv-bear: #ef4466;
-  --tv-bear-muted: rgba(239, 68, 102, 0.24);
-  --tv-accent: #60a5fa;
-  --tv-accent-hover: #3b82f6;
+  --tv-bull: #26b5a8;
+  --tv-bull-muted: rgba(38, 181, 168, 0.24);
+  --tv-bear: #ef5262;
+  --tv-bear-muted: rgba(239, 82, 98, 0.24);
+  --tv-accent: #2f66dd;
+  --tv-accent-hover: #4575e5;
   /* text on solid accent / bull / bear fills, chosen for WCAG AA */
   --tv-warn: #f59e0b;
   --tv-on-accent: #09090b;
   --tv-on-bull: #09090b;
   --tv-on-bear: #09090b;
 
-  --tv-grid-line: #131318;
-  --tv-crosshair: #52525b;
-  --tv-crosshair-label-bg: #1e1e24;
-  --tv-watermark: rgba(244, 244, 246, 0.03);
+  --tv-grid-line: #14284b;
+  --tv-crosshair: #7187a8;
+  --tv-crosshair-label-bg: #1a3158;
+  --tv-watermark: rgba(238, 244, 255, 0.025);
 
-  --tv-scrollbar-thumb: rgba(161, 161, 170, 0.2);
-  --tv-scrollbar-thumb-hover: rgba(161, 161, 170, 0.36);
+  --tv-scrollbar-thumb: rgba(126, 158, 205, 0.28);
+  --tv-scrollbar-thumb-hover: rgba(126, 158, 205, 0.46);
 }
 
 [data-theme="light"] {
